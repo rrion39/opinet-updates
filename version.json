@@ -1,9 +1,9 @@
 {
-  "version": "6.6",
-  "download_url": "https://github.com/rrion39/opinet-updates/releases/download/v6.6/OpinetPrice.zip",
-  "sha256": "e2e9942f550585d7e1162ebd61f9e15108791cd62e0196d0572b9e55e20f7a1f",
-  "issued_at": "2026-12-18T16:02:14.303288+00:00",
-  "expires_at": "2027-03-18T16:02:14.303288+00:00",
+  "version": "6.8",
+  "download_url": "https://github.com/rrion39/opinet-updates/releases/download/v6.8/OpinetPrice.zip",
+  "sha256": "ed8073ff77b3629dff84f260abdfdba54c4bcdbc66d9ac5342871f360328d681",
+  "issued_at": "2026-12-18T16:13:11.695603+00:00",
+  "expires_at": "2027-03-18T16:13:11.695603+00:00",
   "signature_alg": "ed25519",
-  "signature": "mAa/JDZhMQkGB9rX71sTyqkxRZ6C/sOwXZd3++deVkyxKPbyYpaDJmV9k8+YItd2uYa6lSkROK/Xu+W3kDSbAA=="
+  "signature": "dQ24thdkWgmoZXh7ZTCpbXTpaD6qlfqmYxKcETTRQfbslwxWMOt+auPTgvJX6X7vDTWbB6RkfGa4PY/064EJAA=="
 }
