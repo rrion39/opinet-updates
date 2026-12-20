@@ -2,9 +2,11 @@
   "version": "7.12",
   "download_url": "https://github.com/rrion39/opinet-updates/releases/download/v7.12/OpinetPrice.zip",
   "sha256": "44ee0083d7477d963fd5d369c0ebb3dcd71e5bb452eb57fd3674f7bf9139b3f4",
-  "blocked_key_hashes": [],
-  "issued_at": "2026-12-20T08:21:37.259487+00:00",
-  "expires_at": "2027-03-20T08:21:37.259487+00:00",
+  "blocked_key_hashes": [
+    "fc9b5c4bcafc5f02a93429cf66654d4b6f2c7dcc9befdec1b23b13f7d6080f3c"
+  ],
+  "issued_at": "2026-12-20T08:39:11.452419+00:00",
+  "expires_at": "2027-03-20T08:39:11.452419+00:00",
   "signature_alg": "ed25519",
-  "signature": "fy30FbiSlT2empU8Aa3ILQJTzk6Blb0IiDp/dFDBFgo0TMsjndv+cOg5z7Wel3fjiZi+IsSUkKQ5eW3cDeqTCQ=="
+  "signature": "v2mTe9ZlvPITspIKejhDXl+EyKu31Ycu/QTLfCfUoLSmBzLJF+pdUNfq8Od5rSZg7q5fpE/AOSuEHimOi4EqDg=="
 }
